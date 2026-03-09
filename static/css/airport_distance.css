@@ -1,0 +1,141 @@
+:root {
+    /* Paleta de colores Morado y Azul */
+    --bg-start: #1e3a8a;       /* Azul profundo */
+    --bg-end: #9333ea;         /* Morado vibrante */
+    --panel-bg: #ffffff;
+    --panel-border: #e9d5ff;   /* Borde lila suave */
+    --title: #ffffff;
+    --subtitle: #e0e7ff;
+    --text-main: #4c1d95;      /* Texto morado oscuro */
+    --text-soft: #7c3aed;      /* Texto lila */
+    --line: #ddd6fe;           /* Línea lavanda */
+    
+    /* Acentos para botones */
+    --accent-1: #a855f7;       /* Morado claro */
+    --accent-2: #7c3aed;       /* Morado medio */
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /* Degradado en azulito y morado */
+    background: linear-gradient(135deg, var(--bg-start) 0%, #4338ca 45%, var(--bg-end) 100%);
+    color: #fff;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.app-container {
+    max-width: 760px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Nubes estilizadas con toque lila */
+.sky-shape {
+    position: fixed;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 999px;
+    filter: blur(15px);
+    z-index: 1;
+}
+
+.cloud-left { width: 150px; height: 60px; top: 10%; left: -20px; background: rgba(192, 132, 252, 0.2); }
+.cloud-right { width: 200px; height: 80px; top: 20%; right: -30px; background: rgba(129, 140, 248, 0.2); }
+.cloud-bottom { width: 120px; height: 50px; bottom: 10%; left: 15%; background: rgba(167, 139, 250, 0.2); }
+
+.hero-title {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hero-plane {
+    color: #ddd6fe; /* Avión color lavanda claro */
+    filter: drop-shadow(0 0 8px rgba(255,255,255,0.5));
+}
+
+/* Tarjeta principal con bordes más suaves */
+.form-shell {
+    border: none;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    color: var(--text-main);
+    backdrop-filter: blur(10px);
+}
+
+.field-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.icon-origin { background: #818cf8; }      /* Azul lila */
+.icon-destination { background: #a78bfa; } /* Morado */
+
+.form-control.form-control-lg {
+    border-radius: 15px;
+    border: 2px solid var(--line);
+    background: #fdfaff;
+    transition: all 0.3s ease;
+}
+
+.form-control.form-control-lg:focus {
+    border-color: var(--accent-1);
+    box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.2);
+}
+
+/* Divisor de vuelo más moderno */
+.flight-divider::before { background: linear-gradient(90deg, transparent, #818cf8); }
+.flight-divider::after { background: linear-gradient(90deg, #a78bfa, transparent); }
+
+.plane-mid {
+    color: var(--accent-1);
+    transform: rotate(45deg);
+}
+
+/* Botón con degradado morado */
+.btn-calculate {
+    border: 0;
+    border-radius: 15px;
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    font-size: 1.1rem;
+    padding: 1rem;
+    box-shadow: 0 10px 20px rgba(124, 58, 237, 0.3);
+}
+
+.btn-calculate:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(124, 58, 237, 0.4);
+    filter: brightness(1.1);
+}
+
+.route-chip {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    transition: background 0.3s;
+}
+
+.route-chip:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Estilo de la tarjeta de resultados */
+.result-card {
+    border: none;
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+.result-card .card-header {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    color: white;
+    font-weight: 600;
+}
